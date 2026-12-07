@@ -1,19 +1,18 @@
 {
   "version_formato": 5,
-  "fecha_corrida": "2026-12-04",
+  "fecha_corrida": "2026-12-06",
   "frescura_por_comercio": {
-    "la_anonima": "2026-12-04",
-    "carrefour": "2026-12-04",
-    "vea": "2026-12-04",
-    "coop_obrera": "2026-12-04",
-    "coto": "2026-12-04",
-    "jumbo": "2026-12-04",
-    "maxiconsumo": "2026-12-04",
-    "yaguar": "2026-12-04",
-    "makro": "2026-12-04",
-    "multipak": "2026-12-04",
-    "changomas": "2026-12-04"
+    "la_anonima": "2026-12-06",
+    "carrefour": "2026-12-06",
+    "vea": "2026-12-06",
+    "coop_obrera": "2026-12-06",
+    "coto": "2026-12-06",
+    "jumbo": "2026-12-06",
+    "maxiconsumo": "2026-12-06",
+    "yaguar": "2026-12-06",
+    "multipak": "2026-12-06",
+    "changomas": "2026-12-06"
   },
-  "url_paquete": "https://raw.githubusercontent.com/agari1077/super-ahorro-data/main/dist/paquete-2026-12-04.json.gz",
-  "hash_paquete": "sha256:8e7dcb41cd4e6205f061c839ce78ca18344c5b254c937c12971cb2815f5724ec"
+  "url_paquete": "https://raw.githubusercontent.com/agari1077/super-ahorro-data/main/dist/paquete-2026-12-06.json.gz",
+  "hash_paquete": "sha256:0b827df3419dff30f5df870fa58dcd805eaf32228d7d76a9ca96c7efd86baa03"
 }
