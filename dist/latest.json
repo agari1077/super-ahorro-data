@@ -10,10 +10,11 @@
     "jumbo": "2026-12-15",
     "maxiconsumo": "2026-12-15",
     "yaguar": "2026-12-15",
+    "makro": "2026-12-15",
     "diarco": "2026-12-15",
     "multipak": "2026-12-15",
     "changomas": "2026-12-15"
   },
   "url_paquete": "https://raw.githubusercontent.com/agari1077/super-ahorro-data/main/dist/paquete-2026-12-15.json.gz",
-  "hash_paquete": "sha256:d5e3f2c122f21b52ddc66e89eb9a703c511c4c1d60a2cfb27a557c6a6f7a33b2"
+  "hash_paquete": "sha256:30959e4ac6ba1591c47a6a294d98383aebc34bc76c9c38e081a2805b0db48082"
 }
